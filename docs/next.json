@@ -1,1 +1,10 @@
-{"error": "AAE did not load"}
+{
+  "next": {
+    "type": [
+      "Food",
+      "Black"
+    ],
+    "date": "2026-12-04",
+    "days_until": 4
+  }
+}
