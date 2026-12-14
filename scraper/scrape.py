@@ -43,11 +43,10 @@ def parse_bin_panel(html: str):
 
         bin_type = " ".join(raw_type.split())
 
-        cleaned_date = (
-            raw_date.replace("st", "")
-                    .replace("nd", "")
-                    .replace("rd", "")
-                    .replace("th", "")
+        cleaned_date = re.sub(
+            r'(\d+)(st|nd|rd|th)',
+            r'\1',
+            raw_date
         ).strip()
 
         try:
@@ -180,7 +179,6 @@ async def main():
 
         print(f"Downloaded HTML length: {len(aae_html)}")
 
-        # ALWAYS save latest HTML for diagnostics
         Path("docs/aae_raw.html").write_text(
             aae_html,
             encoding="utf-8"
@@ -230,10 +228,9 @@ async def main():
 
         print("Updated next.json")
         print("Updated schedule.json")
+        print("Finished successfully")
 
         await browser.close()
-
-        print("Finished successfully")
 
 
 if __name__ == "__main__":
