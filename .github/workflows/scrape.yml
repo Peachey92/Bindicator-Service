@@ -33,7 +33,7 @@ jobs:
 
       - name: Run scraper
         run: |
-          python scraper/scrape.py || true
+          python scraper/scrape.py
 
       - name: Commit Bindicator output
         run: |
