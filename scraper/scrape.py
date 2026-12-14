@@ -167,7 +167,10 @@ async def main():
                 await page.content(),
                 encoding="utf-8"
             )
-
+            Path("docs/aae_raw.html").write_text(
+                await page.content(),
+                encoding="utf-8"
+            )
             Path("docs/next.json").write_text(
                 '{"error": "AAE did not load"}',
                 encoding="utf-8"
