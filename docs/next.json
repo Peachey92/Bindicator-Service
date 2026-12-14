@@ -1,1 +1,10 @@
-{"error": "Failed to parse bin panel"}
+{
+  "next": {
+    "type": [
+      "Food",
+      "Black"
+    ],
+    "date": "2026-12-18",
+    "days_until": 4
+  }
+}
