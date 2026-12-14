@@ -54,6 +54,11 @@ jobs:
           if [ -f docs/aae_failed.html ]; then
             git add docs/aae_failed.html
           fi
-
+          
+          # Commit fallback debug file only if AAE failed
+          if [ -f docs/aae_raw.html ]; then
+            git add docs/aae_raw.html
+          fi
+          
           git commit -m "Update Bindicator output" || echo "No changes to commit"
           git push
