@@ -162,10 +162,10 @@ async def main():
                 encoding="utf-8"
             )
 
-            Path("docs/aae_raw.html").write_text(
-                await page.content(),
-                encoding="utf-8"
-            )
+          #  Path("docs/aae_raw.html").write_text(
+          #      await page.content(),
+          #      encoding="utf-8"
+          #  )
 
             Path("docs/next.json").write_text(
                 '{"error": "AAE did not load"}',
@@ -179,12 +179,12 @@ async def main():
 
         print(f"Downloaded HTML length: {len(aae_html)}")
 
-        Path("docs/aae_raw.html").write_text(
-            aae_html,
-            encoding="utf-8"
-        )
+        #Path("docs/aae_raw.html").write_text(
+        #    aae_html,
+        #    encoding="utf-8"
+        #)
 
-        print("Saved aae_raw.html")
+        #print("Saved aae_raw.html")
 
         bin_dates = parse_bin_panel(aae_html)
 
