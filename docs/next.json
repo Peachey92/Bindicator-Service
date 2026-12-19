@@ -1,6 +1,7 @@
 {
   "next": {
     "type": [
+      "Food",
       "Green"
     ],
     "date": "2026-12-29",
