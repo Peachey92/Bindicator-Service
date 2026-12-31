@@ -1,9 +1,10 @@
 {
   "next": {
     "type": [
+      "Food",
       "Black"
     ],
     "date": "2027-01-05",
-    "days_until": 6
+    "days_until": 5
   }
 }
